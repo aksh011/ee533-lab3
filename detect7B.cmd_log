@@ -1,0 +1,1 @@
+sch2verilog -intstyle ise -family virtex2p   -w "Z:/Week 3/lab3-mini-ids/detect7B.sch" detect7B.vf

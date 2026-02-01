@@ -1,0 +1,11 @@
+# Output products list for <dualportMem>
+dualportMem.asy
+dualportMem.ngc
+dualportMem.sym
+dualportMem.v
+dualportMem.veo
+dualportMem.vhd
+dualportMem.vho
+dualportMem.xco
+dualportMem_flist.txt
+dualportMem_xmdf.tcl
